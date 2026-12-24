@@ -15,7 +15,7 @@ Data was collected with two Apify Actors: [hyperbach/ai-search-answers](https://
 
 **1. The leader is named first, almost every time.**
 - HubSpot appeared in 25 of 29 answers.
-- It was named first in 23 of those 25.
+- It was the first CRM named in 20 of those 25.
 
 **2. Niche questions are where brands disappear.**
 - For "best CRM for real estate agents", HubSpot was missing on ChatGPT, Gemini and Google AI Mode.
